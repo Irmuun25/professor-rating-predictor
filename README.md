@@ -8,7 +8,7 @@ A natural language processing project that fine-tunes a DistilBERT transformer m
 This repository contains a complete pipeline for fetching, processing, and classifying professor reviews. The model is designed to determine if transformer-based sentiment analysis can accurately predict numerical star ratings based on subjective text feedback. 
 
 ## Data Source
-The dataset consists of 1,250 reviews collected dynamically using the PlanetTerp API. The data covers five Computer Science and Mathematics professors at the University of Maryland: (You can change the names in ipynb file.)
+The dataset consists of 1,250 reviews collected dynamically using the PlanetTerp API. The data covers five Computer Science and Mathematics professors at the University of Maryland:
 * Nelson Padua-Perez
 * Fawzi Emad
 * Justin Wyss-Gallifent
@@ -31,71 +31,20 @@ The fine-tuned model demonstrates strong sentiment detection capabilities, parti
 
 The model rarely confuses extreme ratings but faces some challenges distinguishing subtle linguistic differences in mid-range (2-4 star) reviews, partially due to class imbalances in the source data.
 
-```markdown
 ## Installation & Setup
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/professor-rating-predictor.git](https://github.com/yourusername/professor-rating-predictor.git)
+   git clone https://github.com/Irmuun25/professor-rating-predictor.git
    cd professor-rating-predictor
+   ```
+2. Install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Open `professor-rating-predictor.ipynb` in Jupyter and run all cells to fetch the reviews, fine-tune the model, and view the evaluation metrics and confusion matrix.
 
-```
+To analyze different professors, edit the `PROFESSORS` list in the notebook.
 
-2. Install the required dependencies:
-```bash
-pip install -r requirements.txt
-
-```
-
-
-3. Run the Jupyter Notebook to fetch the data, train the model, and view the evaluation matrices.
-
----
-
-### `requirements.txt`
-
-This file lists all the dependencies required to run your setup and training blocks successfully.
-
-```text
-transformers>=4.0.0
-torch>=2.0.0
-datasets
-pandas
-scikit-learn
-matplotlib
-seaborn
-requests
-tqdm
-numpy
-```
-### `.gitignore`
-
-This file ensures that temporary files, caches, and potentially heavy downloaded model weights are not accidentally committed to your repository.
-
-```text
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# Virtual Environments
-venv/
-env/
-.env/
-
-# Data and Models
-*.csv
-*.pt
-*.bin
-*.safetensors
-/results/
-/logs/
-
-# IDE settings
-.vscode/
-.idea/
-
-```
+## Author
+**Munkh-Irmuun Munkhbat** · [GitHub](https://github.com/Irmuun25) · [LinkedIn](https://linkedin.com/in/munkh-irmuun-munkhbat)
